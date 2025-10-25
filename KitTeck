@@ -1,0 +1,139 @@
+# Let's create a simple one-page HTML + CSS dropshipping website for "Kitchen Tech"
+# Style: black & gold modern, placeholder images and blank prices
+
+html_content = """
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitchen Tech | Modern Home Appliances</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Helvetica Neue', sans-serif;
+            background-color: #0d0d0d;
+            color: #f5f5f5;
+        }
+        header {
+            background-color: #000;
+            color: #d4af37;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+        }
+        header p {
+            font-size: 1.2em;
+            color: #c9a63c;
+        }
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 30px;
+        }
+        .product {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 10px;
+            width: 320px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .product:hover {
+            transform: translateY(-5px);
+            border-color: #d4af37;
+        }
+        .product img {
+            width: 100%;
+            border-radius: 10px;
+            background: #222;
+        }
+        .product h2 {
+            font-size: 1.3em;
+            color: #d4af37;
+            margin: 15px 0 5px;
+        }
+        .product p {
+            font-size: 0.95em;
+            color: #ddd;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 25px;
+            background-color: #d4af37;
+            color: #000;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background-color: #b8902f;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #000;
+            color: #888;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Kitchen Tech</h1>
+        <p>Modern home gadgets for effortless living</p>
+    </header>
+
+    <section class="container">
+        <div class="products">
+
+            <div class="product">
+                <img src="https://via.placeholder.com/320x220?text=Bread+Maker" alt="Bread Maker">
+                <h2>Bread Maker Machine</h2>
+                <p>22 menus, 15-hour timer, 1.5lb capacity. Enjoy fresh bread every morning.</p>
+                <a href="#" class="btn">Shop Now</a>
+            </div>
+
+            <div class="product">
+                <img src="https://via.placeholder.com/320x220?text=Mini+Juicer" alt="Mini Juicer">
+                <h2>Portable Mini Juicer Cup</h2>
+                <p>USB rechargeable travel juicer for smoothies and fresh drinks on the go.</p>
+                <a href="#" class="btn">Shop Now</a>
+            </div>
+
+            <div class="product">
+                <img src="https://via.placeholder.com/320x220?text=Shaker+Bottle" alt="Shaker Bottle">
+                <h2>3-Layer Shaker Bottle</h2>
+                <p>Smart protein shaker with storage layers for powder, pills, and water.</p>
+                <a href="#" class="btn">Shop Now</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Kitchen Tech. All rights reserved. | Placeholder website design.
+    </footer>
+</body>
+</html>
+"""
+
+# Save HTML file
+file_path = "/mnt/data/kitchen_tech.html"
+with open(file_path, "w") as file:
+    file.write(html_content)
+
+file_path
